@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es"><!--Atributo lang definido para español-->
+<!-- HEAD -->
+<head>
+    <!--METADATOS-->
+    <meta charset="utf-8"> <!--define la codificacion de caracteres que usa la pagina web,(Unicode Transformation Format - 8 bits)-->
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!--ajusta el ancho de la pagina al ancho del dispositivo dependiendo de sus pixeles maximos-->
+    <meta name="description" content="Pagina web actividad de MDS - Elias y Ivan"><!--ayuda a los motores de busqueda y usuarios a entender de que trata la pagina,aparece debajo del titulo -->
+    <meta property="og:title" content="TA05_HTML-CSS-JS_25_26"><!--titulo aparece en el enlace compartido-->
+    <meta property="og:description" content="Esta es una pagina web de prueba siguiendo una estrctura."><!--descripcion breve cuando se comparte la url-->
+    <meta property="og:url" content="http://eliasyivan.com"><!--url completa de la pagina-->
+    <!---->
+    <link rel="stylesheet" type="text/css" href="../css/reset.css"> <!--tecnica usada para eliminar los estilos predeterminados que aplican los navegadores (chrome, firefox, edge)--> 
+    <link rel="stylesheet" type="text/css" href="../css/sistemas.css"> <!--estilo de la pagina que voy a dar por css, redireccionado a mi css-->
+    <link rel="icon" href="../images/logo_itb.png" type="image/x-icon"><!--es lo que aparece en el icono de la pestaña en pc-->
+    <title>Sistemas - EI</title> <!--Define el titulo de la pagina web que aparece en la pestaña del navegador, cuando se comparte el enlace en redes sociales--> 
+</head>
+<!-- BODY -->
+ <body>
+    <!--NAVBAR-->
+    <nav class="navbar"><!--nomenclatura nav: menu navegacion que contiene normalmente un menu de enlaces-->
+        <!-- Logo del Navbar -->
+        <a href="../index.html"><!--nomenclatura a: crea enlaces cliqueables que redireccionan a una url destino, obligatorio usarla con href para darle la ruta de la redireccion que queramos.-->
+            <img src="../images/logo_itb.png" class="logo_navbar"><!--nomenclatura img: inserta una imagen, obligatorio usarla con src para darle la ruta de la imagen que queramos, alt texto alternativo si no sale la imagen-->
+        </a>
+        <!-- Titulo del Navbar-->
+        <h1 class="titulo_navbar">PROJECT TITLE IVAN</h1><!--nomenclatura h1: pone el titulo que nosotros queramos poner-->
+        <!-- Lista Enlaces del Navbar -->
+        <ul class="lista_enlaces_navbar"><!--nomenclatura ul: crea una lista que contiene elementos li, por defecto muestra · al lado de los li, ol muestra numeros-->
+            <!--Enlaces de la lista del navbar-->
+            <li><a href="../index.html">INICIO</a></li><!--nomenclatura li: crea un elemento en la lista de ul, obligatoriamente va dentro de ul, a+href ya esta explicado-->
+            <li><a href="./redes.html">REDES</a></li>
+            <li><a href="./sistemas.html">SISTEMAS</a></li>
+            <li><a href="./proyectos.html">PROYECTOS</a></li>
+            <li><a href="./contacto.html">CONTACTO</a></li>
+        </ul>
+    </nav>
+    <!--MAIN-->
+    <main class="main">
+        <!--Figure 1 del main-->
+        <figure class="figure_main">
+            <img src="../images/elias_iquierda_sistemas.png" alt="">
+        </figure>
+        <!--Article-->
+        <article class="article">
+            <section class="section_article">
+                <h1>Windows 11 Corrige el Drenaje de Batería en Procesadores con NPU</h1>
+                <p>La actualización del ecosistema Windows 11 en 2026 ha dado un paso decisivo con el despliegue de los parches acumulativos KB5074109 y KB5073455, diseñados para las compilaciones más recientes del sistema. Más allá de las correcciones de seguridad habituales, estas versiones se centran en la fiabilidad operativa y en ajustes de calidad que impactan directamente en el entorno profesional y doméstico. La mejora más destacada se localiza en la gestión de energía, corrigiendo un fallo específico donde las Unidades de Procesamiento Neuronal (NPU) seguían recibiendo alimentación eléctrica incluso cuando el equipo se encontraba en estado de inactividad. Aunque el ordenador parecía estar "dormido", este consumo fantasma degradaba la autonomía de la batería y provocaba un calentamiento innecesario del chasis en escenarios de movilidad. Esta corrección subraya una lectura más profunda sobre la evolución del hardware: Windows se está adaptando a la integración del silicio dedicado a la Inteligencia Artificial como un componente estándar y no opcional. Lograr que la NPU funcione de manera eficiente en tareas locales requiere una orquestación energética extremadamente delicada que Microsoft está puliendo para garantizar la estabilidad en los portátiles de última generación. Adicionalmente, el paquete de actualización incluye mejoras críticas para herramientas de desarrollo como el Subsistema de Windows para Linux (WSL), asegurando que el sistema operativo siga siendo la plataforma de referencia para el rendimiento técnico y la productividad empresarial en 2026.En última instancia, este tipo de mantenimientos técnicos demuestran que la verdadera innovación.</p>
+            </section>
+            <footer class="footer_article">
+                <p>Última actualicación: 11/01/2026</p>
+            </footer>
+        </article>
+        <!--Figure 2 del main-->
+        <figure class="figure_main">
+            <img src="../images/ivan_derecha_sistemas.png" alt="">
+        </figure>
+    </main>
+    <!--FOOTER-->
+    <footer class="footer">
+        <p>© 2026 E&I | Desarrollado por Elias & Ivan | Todos los derechos reservados</p>    
+    </footer>
+ </body>

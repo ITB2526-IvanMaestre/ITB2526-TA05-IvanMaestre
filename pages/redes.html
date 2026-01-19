@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es"><!--Atributo lang definido para español-->
+<!-- HEAD -->
+<head>
+    <!--METADATOS-->
+    <meta charset="utf-8"> <!--define la codificacion de caracteres que usa la pagina web,(Unicode Transformation Format - 8 bits)-->
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!--ajusta el ancho de la pagina al ancho del dispositivo dependiendo de sus pixeles maximos-->
+    <meta name="description" content="Pagina web actividad de MDS - Elias y Ivan"><!--ayuda a los motores de busqueda y usuarios a entender de que trata la pagina,aparece debajo del titulo -->
+    <meta property="og:title" content="TA05_HTML-CSS-JS_25_26"><!--titulo aparece en el enlace compartido-->
+    <meta property="og:description" content="Esta es una pagina web de prueba siguiendo una estrctura."><!--descripcion breve cuando se comparte la url-->
+    <meta property="og:url" content="http://eliasyivan.com"><!--url completa de la pagina-->
+    <!---->
+    <link rel="stylesheet" type="text/css" href="../css/reset.css"> <!--tecnica usada para eliminar los estilos predeterminados que aplican los navegadores (chrome, firefox, edge)--> 
+    <link rel="stylesheet" type="text/css" href="../css/redes.css"> <!--estilo de la pagina que voy a dar por css, redireccionado a mi css-->
+    <link rel="icon" href="../images/logo_itb.png" type="image/x-icon"><!--es lo que aparece en el icono de la pestaña en pc-->
+    <title>Redes - EI</title> <!--Define el titulo de la pagina web que aparece en la pestaña del navegador, cuando se comparte el enlace en redes sociales--> 
+</head>
+<!-- BODY -->
+ <body>
+    <!--NAVBAR-->
+    <nav class="navbar"><!--nomenclatura nav: menu navegacion que contiene normalmente un menu de enlaces-->
+        <!-- Logo del Navbar -->
+        <a href="../index.html"><!--nomenclatura a: crea enlaces cliqueables que redireccionan a una url destino, obligatorio usarla con href para darle la ruta de la redireccion que queramos.-->
+            <img src="../images/logo_itb.png" class="logo_navbar"><!--nomenclatura img: inserta una imagen, obligatorio usarla con src para darle la ruta de la imagen que queramos, alt texto alternativo si no sale la imagen-->
+        </a>
+        <!-- Titulo del Navbar-->
+        <h1 class="titulo_navbar">PROJECT TITLE IVAN</h1><!--nomenclatura h1: pone el titulo que nosotros queramos poner-->
+        <!-- Lista Enlaces del Navbar -->
+        <ul class="lista_enlaces_navbar"><!--nomenclatura ul: crea una lista que contiene elementos li, por defecto muestra · al lado de los li, ol muestra numeros-->
+            <!--Enlaces de la lista del navbar-->
+            <li><a href="../index.html">INICIO</a></li><!--nomenclatura li: crea un elemento en la lista de ul, obligatoriamente va dentro de ul, a+href ya esta explicado-->
+            <li><a href="./redes.html">REDES</a></li>
+            <li><a href="./sistemas.html">SISTEMAS</a></li>
+            <li><a href="./proyectos.html">PROYECTOS</a></li>
+            <li><a href="./contacto.html">CONTACTO</a></li>
+        </ul>
+    </nav>
+    <!--MAIN-->
+    <main class="main">
+        <!--Figure 1 del main-->
+        <figure class="figure_main">
+            <img src="../images/ivan_iquierda_redes.png" alt="">
+        </figure>
+        <!--Article-->
+        <article class="article">
+            <section class="section_article">
+                <h1>El Impacto Global de la Obsolescencia en Dispositivos en Redes 2G y 3G</h1>
+                <p>Un ejemplo evidente de esta evolución tecnológica se observa en los terminales móviles que carecen de compatibilidad con los estándares 4G o 5G. Aunque la presencia de estos dispositivos es residual, el cese de señal afectará principalmente a modelos muy antiguos que los usuarios conservan como equipos secundarios o de emergencia. Sin embargo, el desafío real reside en el Internet de las Cosas (IoT), donde es sumamente común encontrar sistemas de alarmas de seguridad, botones de teleasistencia y servicios conectados en vehículos que operan bajo protocolos 2G. Al ser aparatos con ciclos de vida más largos, muchos podrían quedar inoperativos si no se actualizan antes de que concluya el proceso de apagado. Afortunadamente, dado que la red 2G se mantendrá activa durante un periodo superior al 3G, existe un margen temporal estratégico para renovar los equipos críticos en toda Europa. Según los informes de la consultora Omdia, este plan avanza de forma decidida para liberar recursos económicos y técnicos, permitiendo que las operadoras se centren en la creciente demanda de las redes de alta velocidad. No obstante, la industria debe prestar especial atención a los usuarios vulnerables que, por motivos económicos o geográficos, siguen dependiendo de estas tecnologías obsoletas para mantenerse comunicados en el entorno digital actual.La migración forzosa hacia infraestructuras de banda ancha no es solo una cuestión de velocidad, sino un imperativo técnico para reducir la latencia en aplicaciones críticas que el 2G simplemente no puede soportar.Al eliminar protocolos de comunicación antiguos, se cierran brechas de seguridad históricas.</p>
+            </section>
+            <footer class="footer_article">
+                <p>Última actualización: 09/01/2026</p>
+            </footer>
+        </article>
+        <!--Figure 2 del main-->
+        <figure class="figure_main">
+            <img src="../images/elias_derecha_redes.png" alt="">
+        </figure>
+    </main>
+    <!--FOOTER-->
+    <footer class="footer">
+        <p>© 2026 E&I | Desarrollado por Elias & Ivan | Todos los derechos reservados</p>    
+    </footer>
+ </body>

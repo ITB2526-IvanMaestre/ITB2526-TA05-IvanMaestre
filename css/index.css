@@ -1,0 +1,189 @@
+/*CUERPO/BODY*/
+body{
+  font-family: Arial, Helvetica, sans-serif; /**Fuente de toda la pagina**/
+  background-color: #c4dafa99; /* Fondo negro con 50% de opacidad (transparente) */
+  width: 100%;/**ancho de la web**/
+  /*height: 100vh;/**altura completa de la pantalla**/
+  /*margin: 0 auto;/**arriba abajo 0, izquierda y derecha auto**/
+  /*margin-top: 85px;/*margen */
+}
+  /*NavBar*/
+  .navbar{
+    background-color: #c4dafac2;
+    box-sizing: border-box; /**es igual al width total y se resta del total el border y el padding**/
+    display: flex;
+    width: 100%;
+    height: 85px;
+    padding: 0 40px;
+    align-items: center;
+    justify-content:space-between;
+    /*max-height: 85px; /* Todo dentro máximo 85px */
+  }
+    /*logo nabvar*/
+    .logo_navbar{
+      width: 45px;
+      height: 45px;
+      /*background-color: azure;*/
+    }
+    /*titulo navbar*/
+    .titulo_navbar{
+      /*background-color: rgba(255, 255, 255, 0.662);*/
+      width: 45%;
+      font-size: 1.5rem; /**Tamaño de fuente (1.5 veces el tamaño base)**/
+      font-weight: 600; /**texto en negrita**/
+      color:rgb(0, 0, 0); /**Color del texto: blanco**/
+
+    }
+    /*lista de enlaces*/
+    .lista_enlaces_navbar{
+      /*background-color: aqua;*/
+      width: 50%;
+      display: flex;
+      gap: 15px;
+      justify-content: flex-end; /* ← Alinea contenido a la derecha */
+
+    }  
+      /*enlaces de la lista*/
+      .lista_enlaces_navbar a{  
+        color:rgb(0, 0, 0); /**Color del texto: blanco**/
+        text-decoration: none;
+        font-size: 1.1rem; /**Tamaño de fuente (1.5 veces el tamaño base)**/
+        font-weight: 600; /**texto en negrita**/
+        transition: color 0.5s; /**Transición suave del color en 0.3 segundos**/
+      }
+      /**pasar por encima de los enlaces**/
+        .lista_enlaces_navbar a:hover {
+          color: #0000ff; /**Cambia el color a dorado (#FFD700) al hacer hover**/
+      }
+  /*Main*/    
+  .main{
+    background-color:#c4dafac2;
+    display: grid;/*flex box filas o columnas, grid filas y columnas a la vez*/
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;/*espacio entre filas y la otra columna*/
+    margin: 30px 40px;/**espaciado para fuera del contenedor**/
+    border-radius: 15px;
+    padding: 20px 20px;
+  }
+    /*article*/
+    .article_main{
+      background-color: #adcdfec2;
+      border-radius: 15px;
+
+    }
+      /**header del article**/
+      .header_article{
+      padding: 20px 20px 0 20px;
+      }
+      .header_article img{
+        border-radius: 15px;
+        width: 100%;/**ancho de la imagen que ocupa todo el contenedor**/
+        height: 100px;
+      }
+      /*sections del article*/
+      .section_article{
+        display: flex;
+        align-items: center; /*centra verticalemnte todo lo que este dentro de este contenedor*/
+        gap: 20px;
+        padding: 20px 20px 0 20px;
+      }
+        /*Titulo y contenido*/
+        .titulo_contenido_section{
+          flex: 3;/*ucupa un 3/4 del contenedor de section article*/
+          text-align: justify
+        }
+        .titulo_contenido_section h1{
+          font-size: 35px;
+        }
+        .titulo_contenido_section p{
+          font-size: 17px;
+          padding-top: 5px;
+          hyphens: auto;/*para poner guienes si no cabe una palabra*/
+          line-height: 1.2;
+          letter-spacing: 1.5px;
+        }
+        /*imagen del section*/
+        .section_article figure{
+          flex: 1;/*ocupa 1/4 cel contenedor de section article*/
+          
+        }
+        .section_article img{
+          width: 100%;/*ocupa el ancho el 100% para que   */
+          border-radius: 15px;
+        }
+      /*footer del article*/
+      .footer_article{
+        /*background-color: #114cab;*/
+        border-radius: 0 0 15px 15px;
+        width: 96%;
+        height: 60px;
+        text-align: center;
+        border-top:3px solid #4d83bca3;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        margin: 20px 2% 10px 2%;
+      }
+
+      .footer_article p{
+        margin: 0; /* Quita el margen por defecto que sube/baja el bloque azul */
+        
+      }
+    /*aside*/
+    .aside{
+      background-color: #adcdfec2;
+      border-radius: 15px;
+    }
+      /*section del aside*/
+      .section_aside{
+        /*background-color: #adcdfec2;*/
+        border-radius: 15px;
+        margin: 20px 20px;
+        text-align: justify;
+      }
+      .section_aside h1{
+        font-size: 25px;
+      } 
+      .section_aside p{
+        font-size: 14px;
+        padding-top: 5px;
+        hyphens: auto;/*para poner guienes si no cabe una palabra*/
+        line-height: 1.2;
+        letter-spacing: 1.5px;
+      } 
+  /*Footer*/  
+  .footer{
+    color: #000000cb;
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #5999ffa8;
+    box-sizing: border-box; /**es igual al width total y se resta del total el border y el padding**/
+    width: 100%;
+    height: 80px;
+  }
+
+
+  /* Estilo para cuando la imagen esté agrandada */
+.img-fullscreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: contain; /* No se deforma y se ve completa */
+    background-color: rgba(0, 0, 0, 0.9); /* Fondo negro detrás */
+    z-index: 9999;
+    cursor: zoom-out;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Cursor de lupa para las imágenes normales */
+.section_article img:hover, .section_aside img:hover {
+    cursor: zoom-in;
+    transition: 0.3s;
+    transform: scale(1.05); /* Agranda un poco las imágenes al pasar por encima */
+}

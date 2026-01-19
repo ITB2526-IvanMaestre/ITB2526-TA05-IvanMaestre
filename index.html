@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es"><!--Atributo lang definido para español-->
+<!-- HEAD -->
+<head>
+    <!--METADATOS-->
+    <meta charset="utf-8"> <!--define la codificacion de caracteres que usa la pagina web,(Unicode Transformation Format - 8 bits)-->
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!--ajusta el ancho de la pagina al ancho del dispositivo dependiendo de sus pixeles maximos-->
+    <meta name="description" content="Pagina web actividad de MDS - Elias y Ivan"><!--ayuda a los motores de busqueda y usuarios a entender de que trata la pagina,aparece debajo del titulo -->
+    <meta property="og:title" content="TA05_HTML-CSS-JS_25_26"><!--titulo aparece en el enlace compartido-->
+    <meta property="og:description" content="Esta es una pagina web de prueba siguiendo una estrctura."><!--descripcion breve cuando se comparte la url-->
+    <meta property="og:url" content="http://eliasyivan.com"><!--url completa de la pagina-->
+    <!---->
+    <link rel="stylesheet" type="text/css" href="./css/reset.css"> <!--tecnica usada para eliminar los estilos predeterminados que aplican los navegadores (chrome, firefox, edge)--> 
+    <link rel="stylesheet" type="text/css" href="./css/index.css"> <!--estilo de la pagina que voy a dar por css, redireccionado a mi css-->
+    <link rel="icon" href="./images/logo_itb.png" type="image/x-icon"><!--es lo que aparece en el icono de la pestaña en pc-->
+    <title>Inicio - EI</title> <!--Define el titulo de la pagina web que aparece en la pestaña del navegador, cuando se comparte el enlace en redes sociales--> 
+</head>
+<!-- BODY -->
+ <body>
+    <!--NAVBAR-->
+    <nav class="navbar"><!--nomenclatura nav: menu navegacion que contiene normalmente un menu de enlaces-->
+        <!-- Logo del Navbar -->
+        <a href="./index.html"><!--nomenclatura a: crea enlaces cliqueables que redireccionan a una url destino, obligatorio usarla con href para darle la ruta de la redireccion que queramos.-->
+            <img src="./images/logo_itb.png" class="logo_navbar"><!--nomenclatura img: inserta una imagen, obligatorio usarla con src para darle la ruta de la imagen que queramos, alt texto alternativo si no sale la imagen-->
+        </a>
+        <!-- Titulo del Navbar-->
+        <h1 class="titulo_navbar">EL NOTICIARI INFORMÀTIC</h1><!--nomenclatura h1: pone el titulo que nosotros queramos poner-->
+        <!-- Lista Enlaces del Navbar -->
+        <ul class="lista_enlaces_navbar"><!--nomenclatura ul: crea una lista que contiene elementos li, por defecto muestra · al lado de los li, ol muestra numeros-->
+            <!--Enlaces de la lista del navbar-->
+            <li><a href="./index.html">INICIO</a></li><!--nomenclatura li: crea un elemento en la lista de ul, obligatoriamente va dentro de ul, a+href ya esta explicado-->
+            <li><a href="./pages/redes.html">REDES</a></li>
+            <li><a href="./pages/sistemas.html">SISTEMAS</a></li>
+            <li><a href="./pages/proyectos.html">PROYECTOS</a></li>
+            <li><a href="./pages/contacto.html">CONTACTO</a></li>
+        </ul>
+    </nav>
+    <!--MAIN-->
+    <main class="main">
+        <!-- Article -->
+        <article class="article_main">
+            <!--Bloque izquierdo-->
+                <!--header-->
+                <header class="header_article">
+                    <img src="./images/banner-t.png" alt="">
+                </header>
+                <!--section 1-->
+                <section class="section_article">
+                    <div class="titulo_contenido_section">
+                        <h1>El fin de las bandas 2G y 3G en la era 5G</h1>
+                        <p>La estrategia actual de la industria se concentra en priorizar las infraestructuras 4G y 5G, los estándares que sostienen nuestra conectividad cotidiana. Referentes globales como Estados Unidos ya han experimentado este proceso, enfrentando desafíos en zonas rurales donde la transición dejó brechas de cobertura temporales. Expertos del sector, como los analistas de Omdia, subrayan que este movimiento responde a una necesidad tanto técnica como financiera para optimizar las redes. Al retirar las señales 2G y 3G, las compañías logran liberar recursos críticos y reasignar el espectro radioeléctrico hacia las tecnologías con mayor volumen de usuarios.</p>
+                    </div>
+                    <figure>
+                        <img src="./images/Project_2_Networking.jpg" alt="">
+                    </figure>
+                </section>
+                <!--section 2-->
+                <section class="section_article">
+                    <figure>
+                        <img src="./images/Project_2_Systems.jpg" alt="">
+                    </figure>
+                    <div class="titulo_contenido_section">
+                        <h1>Windows 11 optimiza la eficiencia de las NPU</h1>
+                        <p>En el mundo del software, existen parches que pasan totalmente inadvertidos y otros que, sin transformar la interfaz, solucionan errores críticos que afectaban directamente la experiencia del usuario. La actualización de seguridad de enero de 2026 para Windows 11 se clasifica en este segundo grupo. Lanzada oficialmente el día 13 de enero bajo el programa Patch Tuesday, esta versión no solo corrige brechas de seguridad, sino que ataja un problema de eficiencia energética en hardware con NPU dedicada. Se había reportado que muchos procesadores de inteligencia artificial seguían activos durante el estado de hibernación, provocando un drenaje innecesario de batería.</p>
+                    </div>
+                </section>
+                <!--footer-->
+                <footer class="footer_article">
+                    <p>Noticias de la última semana</p>
+                </footer>
+        </article>
+        <!-- Aside -->
+        <aside class="aside">
+            <!--section 1-->
+            <section class="section_aside">
+                <h1>La infraestructura de datos se traslada al espacio</h1>
+                <p>La cartografía global de los nodos de datos confirma que la supuesta descentralización de la red es, en realidad, una concentración masiva de infraestructuras que crecen de forma exponencial en puntos estratégicos. La saturación de los emplazamientos terrestres ha llevado a las grandes corporaciones a proyectar sus instalaciones hacia la órbita baja de la Tierra. Esta ambiciosa.</p>
+            </section>
+            <!--section 2-->
+            <section class="section_aside">
+                <h1>El gran desafío de la IA en EE. UU.</h1>
+                <p>Liderar la vanguardia de la inteligencia artificial exige la combinación de dos factores determinantes: la excelencia en hardware de procesamiento y una infraestructura eléctrica inagotable. Actualmente, aunque la industria dispone de los semiconductores más potentes del mercado, se enfrenta al desafío crítico de garantizar el suministro energético que estos requieren. . Se creía que la capacidad instalada.</p>
+            </section>
+        </aside>
+    </main>
+    <!--FOOTER-->
+    <footer class="footer">
+        <p>© 2026 E&I | Desarrollado por Elias & Ivan | Todos los derechos reservados</p>    
+    </footer>
+    <!--javascript-->
+    <script>
+    // Seleccionamos todas las imágenes de tu página
+    document.querySelectorAll('img').forEach(imagen => {
+        imagen.addEventListener('click', () => {
+            // Alterna la clase que la pone a pantalla completa
+            imagen.classList.toggle('img-fullscreen');
+        });
+    });
+</script>
+ </body>

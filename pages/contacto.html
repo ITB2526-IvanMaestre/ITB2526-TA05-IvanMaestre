@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es"><!--Atributo lang definido para español-->
+<!-- HEAD -->
+<head>
+    <!--METADATOS-->
+    <meta charset="utf-8"> <!--define la codificacion de caracteres que usa la pagina web,(Unicode Transformation Format - 8 bits)-->
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!--ajusta el ancho de la pagina al ancho del dispositivo dependiendo de sus pixeles maximos-->
+    <meta name="description" content="Pagina web actividad de MDS - Elias y Ivan"><!--ayuda a los motores de busqueda y usuarios a entender de que trata la pagina,aparece debajo del titulo -->
+    <meta property="og:title" content="TA05_HTML-CSS-JS_25_26"><!--titulo aparece en el enlace compartido-->
+    <meta property="og:description" content="Esta es una pagina web de prueba siguiendo una estrctura."><!--descripcion breve cuando se comparte la url-->
+    <meta property="og:url" content="http://eliasyivan.com"><!--url completa de la pagina-->
+    <!---->
+    <link rel="stylesheet" type="text/css" href="../css/reset.css"> <!--tecnica usada para eliminar los estilos predeterminados que aplican los navegadores (chrome, firefox, edge)--> 
+    <link rel="stylesheet" type="text/css" href="../css/contacto.css"> <!--estilo de la pagina que voy a dar por css, redireccionado a mi css-->
+    <link rel="icon" href="../images/logo_itb.png" type="image/x-icon"><!--es lo que aparece en el icono de la pestaña en pc-->
+    <title>Contacto - EI</title> <!--Define el titulo de la pagina web que aparece en la pestaña del navegador, cuando se comparte el enlace en redes sociales--> 
+</head>
+<!-- BODY -->
+ <body>
+    <!--NAVBAR-->
+    <nav class="navbar"><!--nomenclatura nav: menu navegacion que contiene normalmente un menu de enlaces-->
+        <!-- Logo del Navbar -->
+        <a href="../index.html"><!--nomenclatura a: crea enlaces cliqueables que redireccionan a una url destino, obligatorio usarla con href para darle la ruta de la redireccion que queramos.-->
+            <img src="../images/logo_itb.png" class="logo_navbar"><!--nomenclatura img: inserta una imagen, obligatorio usarla con src para darle la ruta de la imagen que queramos, alt texto alternativo si no sale la imagen-->
+        </a>
+        <!-- Titulo del Navbar-->
+        <h1 class="titulo_navbar">PROJECT TITLE IVAN</h1><!--nomenclatura h1: pone el titulo que nosotros queramos poner-->
+        <!-- Lista Enlaces del Navbar -->
+        <ul class="lista_enlaces_navbar"><!--nomenclatura ul: crea una lista que contiene elementos li, por defecto muestra · al lado de los li, ol muestra numeros-->
+            <!--Enlaces de la lista del navbar-->
+            <li><a href="../index.html">INICIO</a></li><!--nomenclatura li: crea un elemento en la lista de ul, obligatoriamente va dentro de ul, a+href ya esta explicado-->
+            <li><a href="./redes.html">REDES</a></li>
+            <li><a href="./sistemas.html">SISTEMAS</a></li>
+            <li><a href="./proyectos.html">PROYECTOS</a></li>
+            <li><a href="./contacto.html">CONTACTO</a></li>
+        </ul>
+    </nav>
+    <!--MAIN-->
+    <main class="main"> 
+      <section class="section_sections"> 
+        <section class="columna_iz">
+          <article>
+            <h1>Colabora con nuestra propuesta técnica y proyectos</h1>
+            <p>Si posees una visión vanguardista sobre el desarrollo tecnológico y deseas contribuir a la mejora de nuestra máquina arcade, estamos receptivos a propuestas que eleven la experiencia de usuario mediante la placa Micro:bit. Valoramos cualquier sugerencia creativa, desde modificaciones en la arquitectura física del mueble para mejorar su ergonomía, hasta la implementación de funciones avanzadas en el código que optimicen la lógica del juego. Asimismo, si tienes conocimiento sobre materiales sostenibles o de alta resistencia para la fabricación de componentes, tu aportación técnica será clave para maximizar el potencial educativo de este prototipo.! Para participar, te invitamos a completar nuestro formulario de colaboración proporcionando tu nombre y un correo electrónico de contacto válido. Es fundamental que describas tu propuesta con precisión, detallando los beneficios técnicos y la viabilidad de su integración en las futuras versiones del sistema. Analizamos minuciosamente cada idea para asegurar que la robótica y el pensamiento computacional sigan siendo disciplinas accesibles, disruptivas y, sobre todo, inspiradoras para toda la comunidad maker.Entendemos que la tecnología más poderosa es aquella que se construye de forma colectiva.</p>
+          </article>
+        </section>
+          <section class="columna_de">
+            <form class="fields"> 
+              <label for="nombre">Nombre:</label>
+              <input type="text" id="nombre">
+              <label for="apellidos">Apellidos:</label>
+              <input type="text" id="apellidos">
+              <label for="correo">Correo:</label>
+              <input type="email" id="correo">
+              <label for="motivo">Motivo de contacto:</label>
+              <textarea id="motivo" name="motivo" rows="3"></textarea>              
+              <label for="propuesta">Propuesta:</label>
+              <textarea id="propuesta" name="propuesta" rows="5"></textarea>              
+              <button type="submit">Enviar</button>
+            </form>
+          </section>
+      </section>
+    </main>
+    <!--FOOTER-->
+    <footer class="footer">
+        <p>© 2026 E&I | Desarrollado por Elias & Ivan | Todos los derechos reservados</p>    
+    </footer>
+ </body>

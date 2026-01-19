@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es"><!--Atributo lang definido para español-->
+<!-- HEAD -->
+<head>
+    <!--METADATOS-->
+    <meta charset="utf-8"> <!--define la codificacion de caracteres que usa la pagina web,(Unicode Transformation Format - 8 bits)-->
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!--ajusta el ancho de la pagina al ancho del dispositivo dependiendo de sus pixeles maximos-->
+    <meta name="description" content="Pagina web actividad de MDS - Elias y Ivan"><!--ayuda a los motores de busqueda y usuarios a entender de que trata la pagina,aparece debajo del titulo -->
+    <meta property="og:title" content="TA05_HTML-CSS-JS_25_26"><!--titulo aparece en el enlace compartido-->
+    <meta property="og:description" content="Esta es una pagina web de prueba siguiendo una estrctura."><!--descripcion breve cuando se comparte la url-->
+    <meta property="og:url" content="http://eliasyivan.com"><!--url completa de la pagina-->
+    <!---->
+    <link rel="stylesheet" type="text/css" href="../css/reset.css"> <!--tecnica usada para eliminar los estilos predeterminados que aplican los navegadores (chrome, firefox, edge)--> 
+    <link rel="stylesheet" type="text/css" href="../css/proyectos.css"> <!--estilo de la pagina que voy a dar por css, redireccionado a mi css-->
+    <link rel="icon" href="../images/logo_itb.png" type="image/x-icon"><!--es lo que aparece en el icono de la pestaña en pc-->
+    <title>Proyectos - EI</title> <!--Define el titulo de la pagina web que aparece en la pestaña del navegador, cuando se comparte el enlace en redes sociales--> 
+</head>
+<!-- BODY -->
+ <body>
+    <!--NAVBAR-->
+    <nav class="navbar"><!--nomenclatura nav: menu navegacion que contiene normalmente un menu de enlaces-->
+        <!-- Logo del Navbar -->
+        <a href="../index.html"><!--nomenclatura a: crea enlaces cliqueables que redireccionan a una url destino, obligatorio usarla con href para darle la ruta de la redireccion que queramos.-->
+            <img src="../images/logo_itb.png" class="logo_navbar"><!--nomenclatura img: inserta una imagen, obligatorio usarla con src para darle la ruta de la imagen que queramos, alt texto alternativo si no sale la imagen-->
+        </a>
+        <!-- Titulo del Navbar-->
+        <h1 class="titulo_navbar">PROJECT TITLE IVAN</h1><!--nomenclatura h1: pone el titulo que nosotros queramos poner-->
+        <!-- Lista Enlaces del Navbar -->
+        <ul class="lista_enlaces_navbar"><!--nomenclatura ul: crea una lista que contiene elementos li, por defecto muestra · al lado de los li, ol muestra numeros-->
+            <!--Enlaces de la lista del navbar-->
+            <li><a href="../index.html">INICIO</a></li><!--nomenclatura li: crea un elemento en la lista de ul, obligatoriamente va dentro de ul, a+href ya esta explicado-->
+            <li><a href="./redes.html">REDES</a></li>
+            <li><a href="./sistemas.html">SISTEMAS</a></li>
+            <li><a href="./proyectos.html">PROYECTOS</a></li>
+            <li><a href="./contacto.html">CONTACTO</a></li>
+        </ul>
+    </nav>
+    <!--MAIN-->
+    <main class="main">
+        <!--Article-->
+        <article class="article">
+            <!--header-->
+            <header class="header_article">
+                <img src="../images/proyectos_hedear.png" alt="">
+            </header>
+            <!--Section de sections-->
+            <section class="section_sections">
+                <!--columna_izquierda-->
+                <section class="columna_iz">
+                    <div>
+                        <h1>El Compromiso de Samsung con la educación</h1>
+                        <figure>
+                            <img src="../images/proyectos_samsung.png" alt="">
+                        </figure>
+                        <p>En el marco de su compromiso global por construir una sociedad más equitativa, Samsung sitúa a la tecnología como el motor principal para democratizar el aprendizaje y eliminar las barreras de oportunidad. Bajo el ecosistema de 'Tecnología con Propósito', la educación se erige como un pilar fundamental que busca trascender la enseñanza tradicional. La visión de la compañía para 2026 se aleja de la memorización estática para centrarse en un modelo basado en el desarrollo de competencias digitales críticas. Este cambio de paradigma requiere una reconfiguración total del aula física, transformándola en un entorno flexible, modular e inspirador donde el espacio se adapta a la creatividad y no al revés.Con iniciativas que van desde el aula inteligente hasta la formación técnica especializada, Samsung redefine el papel del hardware en la educación, convirtiéndolo en un aliado estratégico para preparar a las nuevas generaciones para los retos de un mercado laboral.</p>
+                    </div>
+                </section>
+                <!--columna_derecha-->
+                <section class="columna_de">
+                    <div>
+                        <h1>El Potencial Ilimitado de Raspberry Pi, Arduino</h1>
+                        <figure>
+                            <img src="../images/proyectos_basket.png" alt="">
+                        </figure>
+                        <p>Fusionar el entretenimiento con el aprendizaje técnico representa una de las estrategias más eficaces para consolidar conocimientos en el entorno educativo y maker. Un proyecto emblemático para 2026 consiste en el desarrollo de una máquina arcade de baloncesto, una actividad que puede completarse en apenas cuatro o cinco horas utilizando la placa Micro:bit. Con un coste inferior a los 20 euros, este microcontrolador se convierte en el cerebro logístico del sistema, encargándose de la detección de encestes y la gestión de puntuaciones mediante su matriz de LEDs integrada. Esta experiencia tangible permite a los desarrolladores salir de la pantalla convencional para interactuar con el mundo físico, transformando conceptos abstractos de programación en resultados visibles y lúdicos.El proceso de construcción no solo fomenta la creatividad técnica, sino que introduce nociones fundamentales de física, diseño de sensores y precisión estructural.</p>
+                    </div>
+                </section>
+            
+            </section>
+            <footer class="footer_article">
+                Datos obtenidos de fuentes oficiales
+            </footer>
+        </article>
+    
+
+    </main>
+    <!--FOOTER-->
+    <footer class="footer">
+        <p>© 2026 E&I | Desarrollado por Elias & Ivan | Todos los derechos reservados</p>    
+    </footer>
+ </body>
